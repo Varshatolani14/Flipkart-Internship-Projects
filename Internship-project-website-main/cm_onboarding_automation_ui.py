@@ -154,8 +154,8 @@ def import_required_modules():
 
 # Configuration
 OAUTH_URL = "https://service.authn-prod.fkcloud.in/v3/oauth/token"
-AUTH_CLIENT_ID = "lockin-cm-sdet"
-AUTH_CLIENT_SECRET = "WaUJxZauchUTesr1Nx37bodep9txujKGVd78ES1KSjbyU9pL"
+AUTH_CLIENT_ID = "CLIENT-ID"
+AUTH_CLIENT_SECRET = "SECRET"
 
 # Environment configurations
 ENVIRONMENT_CONFIGS = {
