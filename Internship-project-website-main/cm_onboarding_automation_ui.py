@@ -160,16 +160,16 @@ AUTH_CLIENT_SECRET = "SECRET"
 # Environment configurations
 ENVIRONMENT_CONFIGS = {
     "production": {
-        "api_root": "http://10.83.37.102/v1/admin",
-        "target_client_id": "wallet_flipkart_plus_prod"
+        "api_root": "ROOT",
+        "target_client_id": "CLIENT ID"
     },
     "playground": {
         "api_root": "http://10.83.38.15/v1/admin",
         "target_client_id": "wallet_flipkart_plus_prod"
     },
     "preprod": {
-        "api_root": "http://10.24.16.28/v1/admin",
-        "target_client_id": "wallet_flipkart_plus_preprod"
+        "api_root": "ROOT",
+        "target_client_id": "CLIENT ID"
     }
 }
 
